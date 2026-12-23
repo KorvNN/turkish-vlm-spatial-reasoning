@@ -1,0 +1,19 @@
+# Gizli bilgiler (API anahtarları)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Video repoya konmaz, README'ye link verilir
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+.DS_Store
