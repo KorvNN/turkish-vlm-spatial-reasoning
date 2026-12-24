@@ -1,0 +1,15 @@
+{
+  "case_id": "case_001",
+  "relations": [
+    {"subject": "Ada", "relation": "west", "reference": "Bora", "steps": 1},
+    {"subject": "Ceren", "relation": "south", "reference": "Bora", "steps": 1}
+  ],
+  "positions": {
+    "Bora": [0, 0],
+    "Ada": [-1, 0],
+    "Ceren": [0, -1]
+  },
+  "query": {"target": "Ada", "from": "Ceren"},
+  "answer_tr": "kuzeybatı",
+  "answer_en": "northwest"
+}
