@@ -1,0 +1,3714 @@
+[
+  {
+    "case_id": "case_001",
+    "relations": [
+      {
+        "subject": "Kaan",
+        "relation": "west",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "west",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ceren": [
+        0,
+        0
+      ],
+      "Deniz": [
+        -2,
+        1
+      ],
+      "Ece": [
+        -1,
+        0
+      ],
+      "Kaan": [
+        -2,
+        0
+      ],
+      "Selin": [
+        0,
+        -1
+      ],
+      "Umut": [
+        0,
+        1
+      ]
+    },
+    "query": {
+      "target": "Umut",
+      "from": "Deniz"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Kaan, Ece'nin bir kare batısındadır. Ceren, Umut'un bir kare güneyindedir. Ceren, Selin'in bir kare kuzeyindedir. Ece, Ceren'in bir kare batısındadır. Deniz, Kaan'ın bir kare kuzeyindedir.",
+    "text_en": "Kaan is one square west of Ece. Ceren is one square south of Umut. Ceren is one square north of Selin. Ece is one square west of Ceren. Deniz is one square north of Kaan.",
+    "question_tr": "Umut, Deniz'e göre hangi yöndedir?",
+    "question_en": "In which direction is Umut from Deniz?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_002",
+    "relations": [
+      {
+        "subject": "Deniz",
+        "relation": "west",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Deniz": [
+        1,
+        1
+      ],
+      "Kaan": [
+        0,
+        1
+      ],
+      "Mert": [
+        2,
+        1
+      ]
+    },
+    "query": {
+      "target": "Kaan",
+      "from": "Mert"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Deniz, Mert'in bir kare batısındadır. Kaan, Deniz'in bir kare batısındadır.",
+    "text_en": "Deniz is one square west of Mert. Kaan is one square west of Deniz.",
+    "question_tr": "Kaan, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Kaan from Mert?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_003",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "east",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "east",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        1,
+        1
+      ],
+      "Bora": [
+        -1,
+        0
+      ],
+      "Ceren": [
+        0,
+        0
+      ],
+      "Ece": [
+        0,
+        1
+      ],
+      "Mert": [
+        1,
+        2
+      ],
+      "Umut": [
+        1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Umut"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Ceren, Ece'nin bir kare güneyindedir. Umut, Ceren'in bir kare doğusundadır. Ali, Ece'nin bir kare doğusundadır. Ceren, Bora'nın bir kare doğusundadır. Ali, Mert'in bir kare güneyindedir.",
+    "text_en": "Ceren is one square south of Ece. Umut is one square east of Ceren. Ali is one square east of Ece. Ceren is one square east of Bora. Ali is one square south of Mert.",
+    "question_tr": "Mert, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Umut?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_004",
+    "relations": [
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        2
+      ],
+      "Bora": [
+        2,
+        2
+      ],
+      "Deniz": [
+        0,
+        1
+      ],
+      "Kaan": [
+        1,
+        2
+      ],
+      "Mert": [
+        1,
+        1
+      ],
+      "Selin": [
+        -1,
+        1
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Selin"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Ali, Kaan'ın bir kare batısındadır. Ali, Deniz'in bir kare kuzeyindedir. Bora, Kaan'ın bir kare doğusundadır. Selin, Deniz'in bir kare batısındadır. Mert, Kaan'ın bir kare güneyindedir.",
+    "text_en": "Ali is one square west of Kaan. Ali is one square north of Deniz. Bora is one square east of Kaan. Selin is one square west of Deniz. Mert is one square south of Kaan.",
+    "question_tr": "Mert, Selin'e göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Selin?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_005",
+    "relations": [
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "north",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -1,
+        0
+      ],
+      "Ali": [
+        1,
+        0
+      ],
+      "Kaan": [
+        1,
+        -1
+      ],
+      "Mert": [
+        0,
+        0
+      ],
+      "Selin": [
+        1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Ada",
+      "from": "Selin"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Ali, Mert'in bir kare doğusundadır. Kaan, Selin'in bir kare kuzeyindedir. Kaan, Ali'nin bir kare güneyindedir. Mert, Ada'nın bir kare doğusundadır.",
+    "text_en": "Ali is one square east of Mert. Kaan is one square north of Selin. Kaan is one square south of Ali. Mert is one square east of Ada.",
+    "question_tr": "Ada, Selin'e göre hangi yöndedir?",
+    "question_en": "In which direction is Ada from Selin?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_006",
+    "relations": [
+      {
+        "subject": "Ada",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        0
+      ],
+      "Deniz": [
+        0,
+        -1
+      ],
+      "Selin": [
+        1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Deniz"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Ada, Selin'in bir kare batısındadır. Deniz, Ada'nın bir kare güneyindedir.",
+    "text_en": "Ada is one square west of Selin. Deniz is one square south of Ada.",
+    "question_tr": "Selin, Deniz'e göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Deniz?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_007",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        -2,
+        -1
+      ],
+      "Ceren": [
+        0,
+        -1
+      ],
+      "Deniz": [
+        -1,
+        0
+      ],
+      "Mert": [
+        -1,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Mert, Ali'nin bir kare doğusundadır. Mert, Deniz'in bir kare güneyindedir. Ceren, Mert'in bir kare doğusundadır.",
+    "text_en": "Mert is one square east of Ali. Mert is one square south of Deniz. Ceren is one square east of Mert.",
+    "question_tr": "Ceren, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Ali?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_008",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "west",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        2,
+        -1
+      ],
+      "Bora": [
+        1,
+        -1
+      ],
+      "Deniz": [
+        1,
+        -2
+      ],
+      "Mert": [
+        0,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Mert, Bora'nın bir kare batısındadır. Bora, Ali'nin bir kare batısındadır. Bora, Deniz'in bir kare kuzeyindedir.",
+    "text_en": "Mert is one square west of Bora. Bora is one square west of Ali. Bora is one square north of Deniz.",
+    "question_tr": "Deniz, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Ali?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_009",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "west",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        1
+      ],
+      "Ali": [
+        0,
+        1
+      ],
+      "Ceren": [
+        0,
+        -1
+      ],
+      "Kaan": [
+        0,
+        0
+      ],
+      "Mert": [
+        1,
+        0
+      ],
+      "Selin": [
+        0,
+        2
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Ada"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Mert, Ada'nın bir kare güneyindedir. Kaan, Mert'in bir kare batısındadır. Kaan, Ali'nin bir kare güneyindedir. Ali, Selin'in bir kare güneyindedir. Ceren, Kaan'ın bir kare güneyindedir.",
+    "text_en": "Mert is one square south of Ada. Kaan is one square west of Mert. Kaan is one square south of Ali. Ali is one square south of Selin. Ceren is one square south of Kaan.",
+    "question_tr": "Selin, Ada'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Ada?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_010",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ece": [
+        -2,
+        -2
+      ],
+      "Mert": [
+        -2,
+        -1
+      ],
+      "Umut": [
+        -2,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Umut"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Mert, Umut'un bir kare güneyindedir. Mert, Ece'nin bir kare kuzeyindedir.",
+    "text_en": "Mert is one square south of Umut. Mert is one square north of Ece.",
+    "question_tr": "Ece, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Umut?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_011",
+    "relations": [
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        1,
+        0
+      ],
+      "Deniz": [
+        2,
+        0
+      ],
+      "Ece": [
+        2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Ali",
+      "from": "Ece"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Deniz, Ali'nin bir kare doğusundadır. Deniz, Ece'nin bir kare kuzeyindedir.",
+    "text_en": "Deniz is one square east of Ali. Deniz is one square north of Ece.",
+    "question_tr": "Ali, Ece'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Ali from Ece?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_012",
+    "relations": [
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "north",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -2,
+        1
+      ],
+      "Ece": [
+        -1,
+        1
+      ],
+      "Mert": [
+        -1,
+        0
+      ],
+      "Selin": [
+        0,
+        1
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Ada"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Selin, Ece'nin bir kare doğusundadır. Ece, Ada'nın bir kare doğusundadır. Ece, Mert'in bir kare kuzeyindedir.",
+    "text_en": "Selin is one square east of Ece. Ece is one square east of Ada. Ece is one square north of Mert.",
+    "question_tr": "Selin, Ada'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Ada?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_013",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "west",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Ceren",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        0
+      ],
+      "Ali": [
+        2,
+        0
+      ],
+      "Ceren": [
+        1,
+        0
+      ],
+      "Selin": [
+        1,
+        1
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Ceren, Selin'in bir kare güneyindedir. Ada, Ceren'in bir kare batısındadır. Ali, Ceren'in bir kare doğusundadır.",
+    "text_en": "Ceren is one square south of Selin. Ada is one square west of Ceren. Ali is one square east of Ceren.",
+    "question_tr": "Selin, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Ali?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_014",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "west",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "west",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ceren": [
+        2,
+        -1
+      ],
+      "Deniz": [
+        1,
+        0
+      ],
+      "Ece": [
+        1,
+        -2
+      ],
+      "Kaan": [
+        1,
+        -1
+      ],
+      "Mert": [
+        0,
+        -1
+      ],
+      "Umut": [
+        2,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Ceren"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Ceren, Umut'un bir kare kuzeyindedir. Ece, Umut'un bir kare batısındadır. Mert, Kaan'ın bir kare batısındadır. Kaan, Deniz'in bir kare güneyindedir. Kaan, Ece'nin bir kare kuzeyindedir.",
+    "text_en": "Ceren is one square north of Umut. Ece is one square west of Umut. Mert is one square west of Kaan. Kaan is one square south of Deniz. Kaan is one square north of Ece.",
+    "question_tr": "Mert, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Ceren?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_015",
+    "relations": [
+      {
+        "subject": "Selin",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        2,
+        0
+      ],
+      "Ali": [
+        0,
+        0
+      ],
+      "Selin": [
+        1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ada",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Selin, Ada'nın bir kare batısındadır. Ali, Selin'in bir kare batısındadır.",
+    "text_en": "Selin is one square west of Ada. Ali is one square west of Selin.",
+    "question_tr": "Ada, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Ada from Ali?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_016",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "east",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Deniz": [
+        1,
+        1
+      ],
+      "Ece": [
+        -1,
+        1
+      ],
+      "Kaan": [
+        0,
+        2
+      ],
+      "Mert": [
+        1,
+        2
+      ],
+      "Selin": [
+        -1,
+        2
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Ece"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Mert, Kaan'ın bir kare doğusundadır. Mert, Deniz'in bir kare kuzeyindedir. Kaan, Selin'in bir kare doğusundadır. Selin, Ece'nin bir kare kuzeyindedir.",
+    "text_en": "Mert is one square east of Kaan. Mert is one square north of Deniz. Kaan is one square east of Selin. Selin is one square north of Ece.",
+    "question_tr": "Deniz, Ece'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Ece?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_017",
+    "relations": [
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "west",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "east",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        1,
+        -1
+      ],
+      "Ceren": [
+        0,
+        -1
+      ],
+      "Deniz": [
+        2,
+        -1
+      ],
+      "Ece": [
+        2,
+        0
+      ],
+      "Umut": [
+        1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Umut",
+      "from": "Ceren"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Deniz, Bora'nın bir kare doğusundadır. Umut, Ece'nin bir kare batısındadır. Bora, Ceren'in bir kare doğusundadır. Deniz, Ece'nin bir kare güneyindedir.",
+    "text_en": "Deniz is one square east of Bora. Umut is one square west of Ece. Bora is one square east of Ceren. Deniz is one square south of Ece.",
+    "question_tr": "Umut, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Umut from Ceren?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_018",
+    "relations": [
+      {
+        "subject": "Deniz",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "west",
+        "reference": "Ali",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        -1,
+        -2
+      ],
+      "Deniz": [
+        -2,
+        -2
+      ],
+      "Kaan": [
+        -2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Kaan",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Deniz, Kaan'ın bir kare güneyindedir. Deniz, Ali'nin bir kare batısındadır.",
+    "text_en": "Deniz is one square south of Kaan. Deniz is one square west of Ali.",
+    "question_tr": "Kaan, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Kaan from Ali?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_019",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "west",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Selin",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        -2
+      ],
+      "Ali": [
+        -1,
+        -2
+      ],
+      "Bora": [
+        2,
+        -2
+      ],
+      "Selin": [
+        -2,
+        -2
+      ],
+      "Umut": [
+        1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Bora"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Umut, Bora'nın bir kare batısındadır. Ali, Ada'nın bir kare batısındadır. Umut, Ada'nın bir kare doğusundadır. Ali, Selin'in bir kare doğusundadır.",
+    "text_en": "Umut is one square west of Bora. Ali is one square west of Ada. Umut is one square east of Ada. Ali is one square east of Selin.",
+    "question_tr": "Selin, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Bora?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_020",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "west",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "south",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        1
+      ],
+      "Ali": [
+        1,
+        0
+      ],
+      "Deniz": [
+        2,
+        1
+      ],
+      "Ece": [
+        2,
+        0
+      ],
+      "Umut": [
+        0,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Umut"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Umut, Ali'nin bir kare batısındadır. Ali, Ada'nın bir kare güneyindedir. Ece, Deniz'in bir kare güneyindedir. Deniz, Ada'nın bir kare doğusundadır.",
+    "text_en": "Umut is one square west of Ali. Ali is one square south of Ada. Ece is one square south of Deniz. Deniz is one square east of Ada.",
+    "question_tr": "Ece, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Umut?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_021",
+    "relations": [
+      {
+        "subject": "Ada",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        -1
+      ],
+      "Kaan": [
+        1,
+        0
+      ],
+      "Mert": [
+        1,
+        1
+      ],
+      "Umut": [
+        2,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ada",
+      "from": "Mert"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Ada, Kaan'ın bir kare güneyindedir. Kaan, Mert'in bir kare güneyindedir. Umut, Kaan'ın bir kare doğusundadır.",
+    "text_en": "Ada is one square south of Kaan. Kaan is one square south of Mert. Umut is one square east of Kaan.",
+    "question_tr": "Ada, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Ada from Mert?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_022",
+    "relations": [
+      {
+        "subject": "Ece",
+        "relation": "east",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        1
+      ],
+      "Ceren": [
+        -2,
+        1
+      ],
+      "Deniz": [
+        -1,
+        0
+      ],
+      "Ece": [
+        -1,
+        1
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Ceren"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Ece, Ceren'in bir kare doğusundadır. Ali, Ece'nin bir kare doğusundadır. Ece, Deniz'in bir kare kuzeyindedir.",
+    "text_en": "Ece is one square east of Ceren. Ali is one square east of Ece. Ece is one square north of Deniz.",
+    "question_tr": "Deniz, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Ceren?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_023",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "north",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Bora",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        0
+      ],
+      "Ali": [
+        1,
+        1
+      ],
+      "Bora": [
+        0,
+        1
+      ],
+      "Ece": [
+        2,
+        1
+      ],
+      "Kaan": [
+        1,
+        2
+      ],
+      "Mert": [
+        2,
+        2
+      ]
+    },
+    "query": {
+      "target": "Kaan",
+      "from": "Bora"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Mert, Kaan'ın bir kare doğusundadır. Ali, Ada'nın bir kare kuzeyindedir. Ali, Ece'nin bir kare batısındadır. Mert, Ece'nin bir kare kuzeyindedir. Ali, Bora'nın bir kare doğusundadır.",
+    "text_en": "Mert is one square east of Kaan. Ali is one square north of Ada. Ali is one square west of Ece. Mert is one square north of Ece. Ali is one square east of Bora.",
+    "question_tr": "Kaan, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Kaan from Bora?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_024",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "north",
+        "reference": "Ceren",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ceren": [
+        1,
+        -1
+      ],
+      "Deniz": [
+        2,
+        -1
+      ],
+      "Umut": [
+        1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Umut"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Ceren, Deniz'in bir kare batısındadır. Umut, Ceren'in bir kare kuzeyindedir.",
+    "text_en": "Ceren is one square west of Deniz. Umut is one square north of Ceren.",
+    "question_tr": "Deniz, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Umut?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_025",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "west",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "north",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        1
+      ],
+      "Ali": [
+        1,
+        0
+      ],
+      "Bora": [
+        1,
+        2
+      ],
+      "Mert": [
+        1,
+        1
+      ]
+    },
+    "query": {
+      "target": "Bora",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Mert, Ali'nin bir kare kuzeyindedir. Ada, Mert'in bir kare batısındadır. Bora, Mert'in bir kare kuzeyindedir.",
+    "text_en": "Mert is one square north of Ali. Ada is one square west of Mert. Bora is one square north of Mert.",
+    "question_tr": "Bora, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Bora from Ali?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_026",
+    "relations": [
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "north",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "north",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -1,
+        -1
+      ],
+      "Ali": [
+        -1,
+        -2
+      ],
+      "Bora": [
+        1,
+        -2
+      ],
+      "Mert": [
+        0,
+        -2
+      ],
+      "Selin": [
+        0,
+        -1
+      ],
+      "Umut": [
+        1,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Ada",
+      "from": "Umut"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Selin, Ada'nın bir kare doğusundadır. Bora, Mert'in bir kare doğusundadır. Mert, Ali'nin bir kare doğusundadır. Umut, Bora'nın bir kare kuzeyindedir. Selin, Mert'in bir kare kuzeyindedir.",
+    "text_en": "Selin is one square east of Ada. Bora is one square east of Mert. Mert is one square east of Ali. Umut is one square north of Bora. Selin is one square north of Mert.",
+    "question_tr": "Ada, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ada from Umut?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_027",
+    "relations": [
+      {
+        "subject": "Ece",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "east",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ece": [
+        0,
+        -2
+      ],
+      "Selin": [
+        1,
+        -2
+      ],
+      "Umut": [
+        -1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Umut",
+      "from": "Selin"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Ece, Selin'in bir kare batısındadır. Ece, Umut'un bir kare doğusundadır.",
+    "text_en": "Ece is one square west of Selin. Ece is one square east of Umut.",
+    "question_tr": "Umut, Selin'e göre hangi yöndedir?",
+    "question_en": "In which direction is Umut from Selin?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_028",
+    "relations": [
+      {
+        "subject": "Kaan",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "south",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -1,
+        2
+      ],
+      "Deniz": [
+        1,
+        1
+      ],
+      "Ece": [
+        1,
+        0
+      ],
+      "Kaan": [
+        2,
+        2
+      ],
+      "Mert": [
+        1,
+        2
+      ],
+      "Selin": [
+        0,
+        2
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Ada"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Kaan, Mert'in bir kare doğusundadır. Selin, Ada'nın bir kare doğusundadır. Ece, Deniz'in bir kare güneyindedir. Mert, Selin'in bir kare doğusundadır. Mert, Deniz'in bir kare kuzeyindedir.",
+    "text_en": "Kaan is one square east of Mert. Selin is one square east of Ada. Ece is one square south of Deniz. Mert is one square east of Selin. Mert is one square north of Deniz.",
+    "question_tr": "Ece, Ada'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Ada?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_029",
+    "relations": [
+      {
+        "subject": "Ece",
+        "relation": "north",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "north",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -2,
+        1
+      ],
+      "Ali": [
+        -2,
+        0
+      ],
+      "Ece": [
+        -1,
+        2
+      ],
+      "Selin": [
+        -1,
+        1
+      ],
+      "Umut": [
+        -1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Umut"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Ece, Selin'in bir kare kuzeyindedir. Ada, Selin'in bir kare batısındadır. Ada, Ali'nin bir kare kuzeyindedir. Ali, Umut'un bir kare batısındadır.",
+    "text_en": "Ece is one square north of Selin. Ada is one square west of Selin. Ada is one square north of Ali. Ali is one square west of Umut.",
+    "question_tr": "Ece, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Umut?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_030",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "west",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ece": [
+        -1,
+        -1
+      ],
+      "Kaan": [
+        0,
+        0
+      ],
+      "Umut": [
+        -1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Kaan"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Umut, Ece'nin bir kare kuzeyindedir. Umut, Kaan'ın bir kare batısındadır.",
+    "text_en": "Umut is one square north of Ece. Umut is one square west of Kaan.",
+    "question_tr": "Ece, Kaan'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Kaan?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_031",
+    "relations": [
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        -1,
+        -2
+      ],
+      "Deniz": [
+        0,
+        -2
+      ],
+      "Ece": [
+        -2,
+        -2
+      ],
+      "Kaan": [
+        -2,
+        -1
+      ],
+      "Mert": [
+        -1,
+        -1
+      ],
+      "Umut": [
+        -2,
+        0
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Mert"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Ali, Deniz'in bir kare batısındadır. Ece, Kaan'ın bir kare güneyindedir. Ali, Ece'nin bir kare doğusundadır. Mert, Kaan'ın bir kare doğusundadır. Kaan, Umut'un bir kare güneyindedir.",
+    "text_en": "Ali is one square west of Deniz. Ece is one square south of Kaan. Ali is one square east of Ece. Mert is one square east of Kaan. Kaan is one square south of Umut.",
+    "question_tr": "Deniz, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Mert?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_032",
+    "relations": [
+      {
+        "subject": "Bora",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "south",
+        "reference": "Bora",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        2,
+        -1
+      ],
+      "Bora": [
+        2,
+        0
+      ],
+      "Mert": [
+        1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Ada",
+      "from": "Mert"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Bora, Mert'in bir kare doğusundadır. Ada, Bora'nın bir kare güneyindedir.",
+    "text_en": "Bora is one square east of Mert. Ada is one square south of Bora.",
+    "question_tr": "Ada, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Ada from Mert?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_033",
+    "relations": [
+      {
+        "subject": "Deniz",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Ceren",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        0
+      ],
+      "Ceren": [
+        1,
+        -2
+      ],
+      "Deniz": [
+        1,
+        -1
+      ],
+      "Selin": [
+        0,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Ada"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Deniz, Ada'nın bir kare güneyindedir. Deniz, Selin'in bir kare doğusundadır. Deniz, Ceren'in bir kare kuzeyindedir.",
+    "text_en": "Deniz is one square south of Ada. Deniz is one square east of Selin. Deniz is one square north of Ceren.",
+    "question_tr": "Ceren, Ada'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Ada?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_034",
+    "relations": [
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        2,
+        0
+      ],
+      "Ali": [
+        2,
+        -1
+      ],
+      "Deniz": [
+        2,
+        1
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Ali"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Ali, Ada'nın bir kare güneyindedir. Deniz, Ada'nın bir kare kuzeyindedir.",
+    "text_en": "Ali is one square south of Ada. Deniz is one square north of Ada.",
+    "question_tr": "Deniz, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Ali?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_035",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        2,
+        0
+      ],
+      "Ceren": [
+        2,
+        -1
+      ],
+      "Deniz": [
+        2,
+        -2
+      ],
+      "Kaan": [
+        1,
+        -2
+      ],
+      "Mert": [
+        1,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Bora"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Ceren, Bora'nın bir kare güneyindedir. Deniz, Kaan'ın bir kare doğusundadır. Kaan, Mert'in bir kare güneyindedir. Ceren, Deniz'in bir kare kuzeyindedir.",
+    "text_en": "Ceren is one square south of Bora. Deniz is one square east of Kaan. Kaan is one square south of Mert. Ceren is one square north of Deniz.",
+    "question_tr": "Mert, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Bora?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_036",
+    "relations": [
+      {
+        "subject": "Ada",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        2,
+        -1
+      ],
+      "Ceren": [
+        0,
+        -2
+      ],
+      "Ece": [
+        1,
+        -1
+      ],
+      "Selin": [
+        1,
+        -2
+      ],
+      "Umut": [
+        2,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Umut"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Ada, Umut'un bir kare kuzeyindedir. Selin, Ceren'in bir kare doğusundadır. Selin, Ece'nin bir kare güneyindedir. Ece, Ada'nın bir kare batısındadır.",
+    "text_en": "Ada is one square north of Umut. Selin is one square east of Ceren. Selin is one square south of Ece. Ece is one square west of Ada.",
+    "question_tr": "Ceren, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Umut?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_037",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "north",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        1,
+        1
+      ],
+      "Ceren": [
+        0,
+        0
+      ],
+      "Ece": [
+        0,
+        2
+      ],
+      "Selin": [
+        1,
+        0
+      ],
+      "Umut": [
+        0,
+        1
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Bora"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Ceren, Selin'in bir kare batısındadır. Ceren, Umut'un bir kare güneyindedir. Bora, Selin'in bir kare kuzeyindedir. Ece, Umut'un bir kare kuzeyindedir.",
+    "text_en": "Ceren is one square west of Selin. Ceren is one square south of Umut. Bora is one square north of Selin. Ece is one square north of Umut.",
+    "question_tr": "Ece, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Bora?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_038",
+    "relations": [
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ceren": [
+        0,
+        1
+      ],
+      "Deniz": [
+        1,
+        2
+      ],
+      "Mert": [
+        -1,
+        2
+      ],
+      "Selin": [
+        0,
+        2
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Deniz"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Selin, Mert'in bir kare doğusundadır. Ceren, Selin'in bir kare güneyindedir. Selin, Deniz'in bir kare batısındadır.",
+    "text_en": "Selin is one square east of Mert. Ceren is one square south of Selin. Selin is one square west of Deniz.",
+    "question_tr": "Mert, Deniz'e göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Deniz?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_039",
+    "relations": [
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "east",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        2,
+        0
+      ],
+      "Bora": [
+        1,
+        0
+      ],
+      "Deniz": [
+        0,
+        0
+      ],
+      "Selin": [
+        2,
+        -1
+      ],
+      "Umut": [
+        2,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Umut",
+      "from": "Deniz"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Bora, Ada'nın bir kare batısındadır. Selin, Umut'un bir kare kuzeyindedir. Bora, Deniz'in bir kare doğusundadır. Selin, Ada'nın bir kare güneyindedir.",
+    "text_en": "Bora is one square west of Ada. Selin is one square north of Umut. Bora is one square east of Deniz. Selin is one square south of Ada.",
+    "question_tr": "Umut, Deniz'e göre hangi yöndedir?",
+    "question_en": "In which direction is Umut from Deniz?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_040",
+    "relations": [
+      {
+        "subject": "Bora",
+        "relation": "south",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Ali",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        0
+      ],
+      "Bora": [
+        -1,
+        1
+      ],
+      "Ceren": [
+        -1,
+        2
+      ],
+      "Deniz": [
+        0,
+        1
+      ],
+      "Kaan": [
+        0,
+        2
+      ]
+    },
+    "query": {
+      "target": "Ali",
+      "from": "Kaan"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Bora, Ceren'in bir kare güneyindedir. Ceren, Kaan'ın bir kare batısındadır. Bora, Deniz'in bir kare batısındadır. Deniz, Ali'nin bir kare kuzeyindedir.",
+    "text_en": "Bora is one square south of Ceren. Ceren is one square west of Kaan. Bora is one square west of Deniz. Deniz is one square north of Ali.",
+    "question_tr": "Ali, Kaan'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ali from Kaan?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_041",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "west",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        1,
+        0
+      ],
+      "Ceren": [
+        2,
+        -1
+      ],
+      "Mert": [
+        1,
+        -1
+      ],
+      "Umut": [
+        1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Umut"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Mert, Ali'nin bir kare güneyindedir. Mert, Ceren'in bir kare batısındadır. Umut, Mert'in bir kare güneyindedir.",
+    "text_en": "Mert is one square south of Ali. Mert is one square west of Ceren. Umut is one square south of Mert.",
+    "question_tr": "Ceren, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Umut?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_042",
+    "relations": [
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -1,
+        -2
+      ],
+      "Ali": [
+        -2,
+        0
+      ],
+      "Ceren": [
+        -2,
+        -2
+      ],
+      "Mert": [
+        0,
+        -2
+      ],
+      "Selin": [
+        -2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Ali"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Selin, Ali'nin bir kare güneyindedir. Mert, Ada'nın bir kare doğusundadır. Ceren, Ada'nın bir kare batısındadır. Ceren, Selin'in bir kare güneyindedir.",
+    "text_en": "Selin is one square south of Ali. Mert is one square east of Ada. Ceren is one square west of Ada. Ceren is one square south of Selin.",
+    "question_tr": "Mert, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Ali?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_043",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "west",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Selin",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        -1
+      ],
+      "Bora": [
+        0,
+        1
+      ],
+      "Ceren": [
+        -1,
+        0
+      ],
+      "Deniz": [
+        1,
+        0
+      ],
+      "Kaan": [
+        -1,
+        -1
+      ],
+      "Selin": [
+        0,
+        0
+      ]
+    },
+    "query": {
+      "target": "Deniz",
+      "from": "Ali"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Ceren, Selin'in bir kare batısındadır. Kaan, Ceren'in bir kare güneyindedir. Selin, Bora'nın bir kare güneyindedir. Kaan, Ali'nin bir kare batısındadır. Deniz, Selin'in bir kare doğusundadır.",
+    "text_en": "Ceren is one square west of Selin. Kaan is one square south of Ceren. Selin is one square south of Bora. Kaan is one square west of Ali. Deniz is one square east of Selin.",
+    "question_tr": "Deniz, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Deniz from Ali?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_044",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        -2,
+        -2
+      ],
+      "Mert": [
+        -1,
+        -1
+      ],
+      "Umut": [
+        -1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Bora"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Umut, Mert'in bir kare güneyindedir. Bora, Umut'un bir kare batısındadır.",
+    "text_en": "Umut is one square south of Mert. Bora is one square west of Umut.",
+    "question_tr": "Mert, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Bora?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_045",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Deniz",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        0,
+        1
+      ],
+      "Ceren": [
+        1,
+        2
+      ],
+      "Deniz": [
+        1,
+        1
+      ],
+      "Mert": [
+        2,
+        1
+      ]
+    },
+    "query": {
+      "target": "Bora",
+      "from": "Ceren"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Ceren, Deniz'in bir kare kuzeyindedir. Bora, Deniz'in bir kare batısındadır. Mert, Deniz'in bir kare doğusundadır.",
+    "text_en": "Ceren is one square north of Deniz. Bora is one square west of Deniz. Mert is one square east of Deniz.",
+    "question_tr": "Bora, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Bora from Ceren?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_046",
+    "relations": [
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        2,
+        -1
+      ],
+      "Ceren": [
+        2,
+        -2
+      ],
+      "Mert": [
+        2,
+        2
+      ],
+      "Selin": [
+        2,
+        0
+      ],
+      "Umut": [
+        2,
+        1
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Mert"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Ali, Selin'in bir kare güneyindedir. Ceren, Ali'nin bir kare güneyindedir. Mert, Umut'un bir kare kuzeyindedir. Selin, Umut'un bir kare güneyindedir.",
+    "text_en": "Ali is one square south of Selin. Ceren is one square south of Ali. Mert is one square north of Umut. Selin is one square south of Umut.",
+    "question_tr": "Ceren, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Mert?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_047",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Bora",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        -1,
+        -2
+      ],
+      "Ceren": [
+        -1,
+        -1
+      ],
+      "Kaan": [
+        -1,
+        0
+      ],
+      "Selin": [
+        0,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Kaan"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Ceren, Kaan'ın bir kare güneyindedir. Selin, Ceren'in bir kare doğusundadır. Ceren, Bora'nın bir kare kuzeyindedir.",
+    "text_en": "Ceren is one square south of Kaan. Selin is one square east of Ceren. Ceren is one square north of Bora.",
+    "question_tr": "Selin, Kaan'a göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Kaan?",
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast"
+  },
+  {
+    "case_id": "case_048",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "east",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "south",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        1,
+        0
+      ],
+      "Deniz": [
+        1,
+        -1
+      ],
+      "Ece": [
+        2,
+        0
+      ],
+      "Kaan": [
+        0,
+        -1
+      ],
+      "Mert": [
+        2,
+        1
+      ],
+      "Umut": [
+        2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Kaan",
+      "from": "Bora"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Umut, Deniz'in bir kare doğusundadır. Deniz, Kaan'ın bir kare doğusundadır. Bora, Ece'nin bir kare batısındadır. Ece, Mert'in bir kare güneyindedir. Umut, Ece'nin bir kare güneyindedir.",
+    "text_en": "Umut is one square east of Deniz. Deniz is one square east of Kaan. Bora is one square west of Ece. Ece is one square south of Mert. Umut is one square south of Ece.",
+    "question_tr": "Kaan, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Kaan from Bora?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_049",
+    "relations": [
+      {
+        "subject": "Kaan",
+        "relation": "east",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "south",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Bora",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        -1,
+        -1
+      ],
+      "Ceren": [
+        -1,
+        0
+      ],
+      "Kaan": [
+        0,
+        -1
+      ],
+      "Umut": [
+        -1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Umut"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Kaan, Bora'nın bir kare doğusundadır. Bora, Ceren'in bir kare güneyindedir. Umut, Bora'nın bir kare güneyindedir.",
+    "text_en": "Kaan is one square east of Bora. Bora is one square south of Ceren. Umut is one square south of Bora.",
+    "question_tr": "Ceren, Umut'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Umut?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_050",
+    "relations": [
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        -1
+      ],
+      "Ceren": [
+        1,
+        -2
+      ],
+      "Kaan": [
+        0,
+        -2
+      ],
+      "Mert": [
+        -1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Ceren"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Kaan, Ali'nin bir kare güneyindedir. Kaan, Mert'in bir kare doğusundadır. Ceren, Kaan'ın bir kare doğusundadır.",
+    "text_en": "Kaan is one square south of Ali. Kaan is one square east of Mert. Ceren is one square east of Kaan.",
+    "question_tr": "Mert, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Ceren?",
+    "answer_tr": "batı",
+    "answer_en": "west"
+  },
+  {
+    "case_id": "case_051",
+    "relations": [
+      {
+        "subject": "Bora",
+        "relation": "north",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        1
+      ],
+      "Bora": [
+        0,
+        2
+      ],
+      "Ece": [
+        1,
+        2
+      ],
+      "Mert": [
+        1,
+        1
+      ],
+      "Selin": [
+        0,
+        0
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Selin"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Bora, Ada'nın bir kare kuzeyindedir. Bora, Ece'nin bir kare batısındadır. Mert, Ece'nin bir kare güneyindedir. Selin, Ada'nın bir kare güneyindedir.",
+    "text_en": "Bora is one square north of Ada. Bora is one square west of Ece. Mert is one square south of Ece. Selin is one square south of Ada.",
+    "question_tr": "Mert, Selin'e göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Selin?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_052",
+    "relations": [
+      {
+        "subject": "Mert",
+        "relation": "east",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        -1,
+        0
+      ],
+      "Ali": [
+        -2,
+        -2
+      ],
+      "Deniz": [
+        -2,
+        0
+      ],
+      "Ece": [
+        -2,
+        -1
+      ],
+      "Mert": [
+        -1,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Ada",
+      "from": "Mert"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Mert, Ali'nin bir kare doğusundadır. Ali, Ece'nin bir kare güneyindedir. Deniz, Ada'nın bir kare batısındadır. Deniz, Ece'nin bir kare kuzeyindedir.",
+    "text_en": "Mert is one square east of Ali. Ali is one square south of Ece. Deniz is one square west of Ada. Deniz is one square north of Ece.",
+    "question_tr": "Ada, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Ada from Mert?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_053",
+    "relations": [
+      {
+        "subject": "Kaan",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        -2
+      ],
+      "Bora": [
+        -1,
+        -2
+      ],
+      "Kaan": [
+        0,
+        -2
+      ],
+      "Selin": [
+        0,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Bora"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Kaan, Selin'in bir kare güneyindedir. Bora, Kaan'ın bir kare batısındadır. Ada, Kaan'ın bir kare doğusundadır.",
+    "text_en": "Kaan is one square south of Selin. Bora is one square west of Kaan. Ada is one square east of Kaan.",
+    "question_tr": "Selin, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Bora?",
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast"
+  },
+  {
+    "case_id": "case_054",
+    "relations": [
+      {
+        "subject": "Ada",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        0
+      ],
+      "Ceren": [
+        0,
+        1
+      ],
+      "Mert": [
+        -1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Mert",
+      "from": "Ceren"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Ada, Mert'in bir kare doğusundadır. Ceren, Ada'nın bir kare kuzeyindedir.",
+    "text_en": "Ada is one square east of Mert. Ceren is one square north of Ada.",
+    "question_tr": "Mert, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Mert from Ceren?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_055",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "west",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ceren": [
+        -2,
+        -2
+      ],
+      "Kaan": [
+        -2,
+        0
+      ],
+      "Mert": [
+        -1,
+        -1
+      ],
+      "Umut": [
+        -2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Kaan",
+      "from": "Mert"
+    },
+    "steps_needed": 2,
+    "has_distractor": true,
+    "text_tr": "Umut, Mert'in bir kare batısındadır. Umut, Kaan'ın bir kare güneyindedir. Ceren, Umut'un bir kare güneyindedir.",
+    "text_en": "Umut is one square west of Mert. Umut is one square south of Kaan. Ceren is one square south of Umut.",
+    "question_tr": "Kaan, Mert'e göre hangi yöndedir?",
+    "question_en": "In which direction is Kaan from Mert?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_056",
+    "relations": [
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Kaan",
+        "relation": "west",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "north",
+        "reference": "Ada",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        2,
+        -1
+      ],
+      "Ceren": [
+        1,
+        0
+      ],
+      "Ece": [
+        2,
+        1
+      ],
+      "Kaan": [
+        1,
+        -2
+      ],
+      "Mert": [
+        2,
+        0
+      ],
+      "Umut": [
+        2,
+        -2
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Kaan"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Ceren, Mert'in bir kare batısındadır. Ada, Umut'un bir kare kuzeyindedir. Mert, Ece'nin bir kare güneyindedir. Kaan, Umut'un bir kare batısındadır. Mert, Ada'nın bir kare kuzeyindedir.",
+    "text_en": "Ceren is one square west of Mert. Ada is one square north of Umut. Mert is one square south of Ece. Kaan is one square west of Umut. Mert is one square north of Ada.",
+    "question_tr": "Ceren, Kaan'a göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Kaan?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_057",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "north",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "west",
+        "reference": "Ada",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "east",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        0,
+        0
+      ],
+      "Deniz": [
+        -1,
+        0
+      ],
+      "Ece": [
+        -2,
+        0
+      ],
+      "Selin": [
+        -2,
+        -2
+      ],
+      "Umut": [
+        -2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Ada"
+    },
+    "steps_needed": 4,
+    "has_distractor": false,
+    "text_tr": "Umut, Selin'in bir kare kuzeyindedir. Deniz, Ada'nın bir kare batısındadır. Deniz, Ece'nin bir kare doğusundadır. Umut, Ece'nin bir kare güneyindedir.",
+    "text_en": "Umut is one square north of Selin. Deniz is one square west of Ada. Deniz is one square east of Ece. Umut is one square south of Ece.",
+    "question_tr": "Selin, Ada'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Ada?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_058",
+    "relations": [
+      {
+        "subject": "Ali",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "north",
+        "reference": "Bora",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        2,
+        1
+      ],
+      "Bora": [
+        2,
+        0
+      ],
+      "Kaan": [
+        2,
+        2
+      ]
+    },
+    "query": {
+      "target": "Bora",
+      "from": "Kaan"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Ali, Kaan'ın bir kare güneyindedir. Ali, Bora'nın bir kare kuzeyindedir.",
+    "text_en": "Ali is one square south of Kaan. Ali is one square north of Bora.",
+    "question_tr": "Bora, Kaan'a göre hangi yöndedir?",
+    "question_en": "In which direction is Bora from Kaan?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_059",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "west",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "north",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "north",
+        "reference": "Mert",
+        "steps": 1
+      },
+      {
+        "subject": "Bora",
+        "relation": "west",
+        "reference": "Ali",
+        "steps": 1
+      },
+      {
+        "subject": "Ece",
+        "relation": "east",
+        "reference": "Mert",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        -1
+      ],
+      "Bora": [
+        -1,
+        -1
+      ],
+      "Ceren": [
+        -2,
+        0
+      ],
+      "Ece": [
+        -1,
+        -2
+      ],
+      "Mert": [
+        -2,
+        -2
+      ],
+      "Umut": [
+        -2,
+        -1
+      ]
+    },
+    "query": {
+      "target": "Ece",
+      "from": "Ali"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Umut, Bora'nın bir kare batısındadır. Ceren, Umut'un bir kare kuzeyindedir. Umut, Mert'in bir kare kuzeyindedir. Bora, Ali'nin bir kare batısındadır. Ece, Mert'in bir kare doğusundadır.",
+    "text_en": "Umut is one square west of Bora. Ceren is one square north of Umut. Umut is one square north of Mert. Bora is one square west of Ali. Ece is one square east of Mert.",
+    "question_tr": "Ece, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Ece from Ali?",
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest"
+  },
+  {
+    "case_id": "case_060",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "east",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "west",
+        "reference": "Deniz",
+        "steps": 1
+      },
+      {
+        "subject": "Selin",
+        "relation": "east",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Deniz",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        -1,
+        2
+      ],
+      "Bora": [
+        -1,
+        0
+      ],
+      "Deniz": [
+        0,
+        2
+      ],
+      "Ece": [
+        0,
+        1
+      ],
+      "Selin": [
+        0,
+        0
+      ],
+      "Umut": [
+        1,
+        2
+      ]
+    },
+    "query": {
+      "target": "Bora",
+      "from": "Ali"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Umut, Deniz'in bir kare doğusundadır. Selin, Ece'nin bir kare güneyindedir. Ali, Deniz'in bir kare batısındadır. Selin, Bora'nın bir kare doğusundadır. Deniz, Ece'nin bir kare kuzeyindedir.",
+    "text_en": "Umut is one square east of Deniz. Selin is one square south of Ece. Ali is one square west of Deniz. Selin is one square east of Bora. Deniz is one square north of Ece.",
+    "question_tr": "Bora, Ali'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Bora from Ali?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  },
+  {
+    "case_id": "case_061",
+    "relations": [
+      {
+        "subject": "Kaan",
+        "relation": "east",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Bora": [
+        -1,
+        1
+      ],
+      "Ceren": [
+        1,
+        1
+      ],
+      "Kaan": [
+        0,
+        1
+      ]
+    },
+    "query": {
+      "target": "Ceren",
+      "from": "Bora"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Kaan, Bora'nın bir kare doğusundadır. Ceren, Kaan'ın bir kare doğusundadır.",
+    "text_en": "Kaan is one square east of Bora. Ceren is one square east of Kaan.",
+    "question_tr": "Ceren, Bora'ya göre hangi yöndedir?",
+    "question_en": "In which direction is Ceren from Bora?",
+    "answer_tr": "doğu",
+    "answer_en": "east"
+  },
+  {
+    "case_id": "case_062",
+    "relations": [
+      {
+        "subject": "Selin",
+        "relation": "north",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "east",
+        "reference": "Ece",
+        "steps": 1
+      },
+      {
+        "subject": "Ada",
+        "relation": "east",
+        "reference": "Selin",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "south",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Mert",
+        "relation": "west",
+        "reference": "Selin",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ada": [
+        1,
+        0
+      ],
+      "Ceren": [
+        1,
+        -1
+      ],
+      "Ece": [
+        0,
+        -1
+      ],
+      "Mert": [
+        -1,
+        0
+      ],
+      "Selin": [
+        0,
+        0
+      ],
+      "Umut": [
+        -1,
+        1
+      ]
+    },
+    "query": {
+      "target": "Umut",
+      "from": "Ceren"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Selin, Ece'nin bir kare kuzeyindedir. Ceren, Ece'nin bir kare doğusundadır. Ada, Selin'in bir kare doğusundadır. Mert, Umut'un bir kare güneyindedir. Mert, Selin'in bir kare batısındadır.",
+    "text_en": "Selin is one square north of Ece. Ceren is one square east of Ece. Ada is one square east of Selin. Mert is one square south of Umut. Mert is one square west of Selin.",
+    "question_tr": "Umut, Ceren'e göre hangi yöndedir?",
+    "question_en": "In which direction is Umut from Ceren?",
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest"
+  },
+  {
+    "case_id": "case_063",
+    "relations": [
+      {
+        "subject": "Deniz",
+        "relation": "south",
+        "reference": "Ceren",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Selin",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ceren": [
+        2,
+        1
+      ],
+      "Deniz": [
+        2,
+        0
+      ],
+      "Selin": [
+        2,
+        2
+      ]
+    },
+    "query": {
+      "target": "Selin",
+      "from": "Deniz"
+    },
+    "steps_needed": 2,
+    "has_distractor": false,
+    "text_tr": "Deniz, Ceren'in bir kare güneyindedir. Ceren, Selin'in bir kare güneyindedir.",
+    "text_en": "Deniz is one square south of Ceren. Ceren is one square south of Selin.",
+    "question_tr": "Selin, Deniz'e göre hangi yöndedir?",
+    "question_en": "In which direction is Selin from Deniz?",
+    "answer_tr": "kuzey",
+    "answer_en": "north"
+  },
+  {
+    "case_id": "case_064",
+    "relations": [
+      {
+        "subject": "Umut",
+        "relation": "east",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ali",
+        "relation": "east",
+        "reference": "Umut",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "south",
+        "reference": "Kaan",
+        "steps": 1
+      },
+      {
+        "subject": "Ceren",
+        "relation": "west",
+        "reference": "Bora",
+        "steps": 1
+      },
+      {
+        "subject": "Umut",
+        "relation": "south",
+        "reference": "Ece",
+        "steps": 1
+      }
+    ],
+    "positions": {
+      "Ali": [
+        0,
+        0
+      ],
+      "Bora": [
+        -1,
+        -1
+      ],
+      "Ceren": [
+        -2,
+        -1
+      ],
+      "Ece": [
+        -1,
+        1
+      ],
+      "Kaan": [
+        -2,
+        0
+      ],
+      "Umut": [
+        -1,
+        0
+      ]
+    },
+    "query": {
+      "target": "Bora",
+      "from": "Ece"
+    },
+    "steps_needed": 4,
+    "has_distractor": true,
+    "text_tr": "Umut, Kaan'ın bir kare doğusundadır. Ali, Umut'un bir kare doğusundadır. Ceren, Kaan'ın bir kare güneyindedir. Ceren, Bora'nın bir kare batısındadır. Umut, Ece'nin bir kare güneyindedir.",
+    "text_en": "Umut is one square east of Kaan. Ali is one square east of Umut. Ceren is one square south of Kaan. Ceren is one square west of Bora. Umut is one square south of Ece.",
+    "question_tr": "Bora, Ece'ye göre hangi yöndedir?",
+    "question_en": "In which direction is Bora from Ece?",
+    "answer_tr": "güney",
+    "answer_en": "south"
+  }
+]
