@@ -6,7 +6,43 @@ SEC 401.2, Project 3: Text and Diagram Reasoning
 
 Bir görsel dil modeline aynı yön bulma sorusunu Türkçe metin, İngilizce metin ve resim olarak soruyoruz. Sorunun veriliş biçimi modelin başarısını değiştiriyor mu, buna bakıyoruz.
 
-Her sahneyi üç koşulda da aynı modele, aynı ayarlarla soracağız. Kullanacağımız modeli henüz seçmedik.
+Her sahneyi üç koşulda da aynı modele, aynı ayarlarla soracağız. Ana modelimiz Qwen3.5-9B. Diğer modeller aşağıdaki **Modeller** bölümünde.
+
+## Modeller
+
+Ana model `Qwen/Qwen3.5-9B`. Yanına Türkçe eğitilmiş modelleri, temel aldıkları orijinal modelle çift olarak koyuyoruz. Bir çiftin iki modeli arasındaki fark, Türkçe eğitimin etkisini gösteriyor. Bütün modeller aynı 64 sahneyi aynı promptlarla çözüyor.
+
+| # | Model (Hugging Face) | Rol | Çifti | Koşullar | Donanım |
+|---|---|---|---|---|---|
+| 1 | `Qwen/Qwen3.5-9B` | Ana model | — | Hepsi | A100 (T4'te 8-bit) |
+| 2 | `google/gemma-3-4b-it` | Temel model | #3 | Hepsi | T4 |
+| 3 | `ytu-ce-cosmos/CulTURLU-Gemma3-4B` | Türkçe (YTÜ Cosmos, kültür odaklı) | #2 | Hepsi | T4 |
+| 4 | `google/gemma-4-E4B-it` | Temel model | #5 | Hepsi | A100 (T4'te 8-bit) |
+| 5 | `AlicanKiraz0/Kizagan-E4B-Turkish-Reasoning-Model` | Türkçe (akıl yürütme odaklı) | #4 | Hepsi | A100 (T4'te 8-bit) |
+| 6 | `Qwen/Qwen3.5-27B` | Temel model | #7 | Hepsi | A100 |
+| 7 | `Trendyol/Trendyol-Vision-Master` | Türkçe (Trendyol) | #6 | Hepsi | A100 |
+| 8 | `AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16` | Türkçe metin modeli | — | Sadece TR ve EN metin | A100 (T4'te 8-bit) |
+| 9 | `Qwen/Qwen3.5-4B` | Fine-tuning öncesi | #10 | Hepsi | T4 |
+| 10 | Qwen3.5-4B + bizim QLoRA adaptörümüz | Fine-tuning sonrası | #9 | Hepsi | T4 |
+
+Elediğimiz modeller (README'de gerekçesiyle yazılacak):
+
+- `BILGEM-AI/Bilge-gemma3-27b-translate`: çeviri modeli, soru cevaplamak için yapılmamış.
+- `BILGEM-AI/Bilge-9B-base`: talimat eğitimi yok. Yerine #8'i kullanıyoruz.
+- `Trendyol-Vision-Flash`: 1B, e-ticarete özel.
+- `Turkish-LLaVA-v0.1`: 2024'ten kalma, eski kod.
+
+Kurallar:
+
+- Her modelin commit hash'i (`revision=`) sabitlenir ve README'ye yazılır.
+- Cevaplar `do_sample=False` ile üretilir, yani her çalıştırmada aynı çıkar.
+- Qwen3.5 varsayılan olarak "thinking" modunda açılır. Biz `enable_thinking=False` ile kapatıyoruz.
+- Gemma modelleri fp16'da bozuk çıktı veriyor (hep `<pad>`). Bu yüzden her zaman bf16 kullanıyoruz.
+- CulTURLU'nun ve Kızağan'ın kendi resim işlemcisi (processor) ayarı yok. Temel modelinkini kullanıyoruz, tokenizer'ları aynı.
+- Ana deney A100'de bf16 ile yapılacak. T4'te 8-bit ile yaptığımız denemeler sadece pilot.
+- Fine-tuning için eğitim sahneleri ayrı bir seed ile üretilir ve test sahneleriyle çakışmadığı kontrol edilir.
+
+Pilot denemenin kodu ve sonuçları `pilot/` klasöründe.
 
 ## Sahneler
 

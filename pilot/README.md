@@ -1,0 +1,29 @@
+# Pilot: duman testi (smoke test)
+
+29 Aralık 2026'da Colab T4'te yapıldı. Amaç, modellerin yüklenip yüklenmediğini, resmi okuyup okumadığını ve cevap biçimini görmekti. Bu bir sonuç değil. A100 o gün yoktu, 9B'lik modeller 8-bit çalıştı.
+
+Tek sahne kullandık: `sample_case.json` ile aynı (Ada, Bora'nın batısında; Ceren, Bora'nın güneyinde). Soru "Ada, Ceren'e göre hangi yönde?", doğru cevap kuzeybatı / northwest. Resmi `smoke_scene.png`.
+
+| Model | Hassasiyet | TR metin | EN metin | Resim + TR | Resim + EN | Resmi okuma |
+|---|---|---|---|---|---|---|
+| Qwen3.5-4B | fp16 | Kuzey | north | sağ | north | doğru |
+| Qwen3.5-9B | 8-bit | Kuzey | North | Kuzey | **northwest** | doğru |
+| CulTURLU-Gemma3-4B | bf16 | Kuzey | North | Kuzey | South | Ceren'in sütununu yanlış verdi |
+| Kızağan-E4B | 8-bit | cümle, "batı" | Northeast | cümle, "batı" | **Northwest** | doğru |
+| Bilge-9B-Instruct | 8-bit | Kuzey | North | — | — | — |
+
+"Resmi okuma" sorusu: "Görselde hangi isimler yazıyor? Her ismin ızgarada hangi satır ve sütunda olduğunu yaz."
+
+Gördüklerimiz:
+
+- Modellerin çoğu çapraz yönün bir parçasını atıp "Kuzey" dedi.
+- Kızağan Türkçede "Yalnızca yönün adını yaz" talimatına uymayıp cümle kurdu, İngilizcede uydu.
+- Qwen3.5-4B resmi doğru okudu ama yönü yanlış buldu. Yani hata görmede değil, akıl yürütmede.
+
+## Dosyalar
+
+- `smoke_setup.py`: Colab'da çalışan kod. Önce bu dosya çalıştırılır, sonra her model için `run_model(i)` çağrılır.
+- `smoke_results_t4.jsonl`: model 0-2'nin ham cevapları.
+- `smoke_results_t4_9b.jsonl`: model 3-4'ün ham cevapları.
+- `smoke_m3.log`, `smoke_m4.log`: 9B modellerin debug çıktıları.
+- `smoke_session_log.md`: ilk oturumun Colab kaydı. Bu kayıttaki kodda T4 için hâlâ fp16 seçiliyor. Gemma'nın bozuk çıktısından sonra bf16'ya geçtik.

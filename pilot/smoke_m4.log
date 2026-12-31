@@ -1,0 +1,27 @@
+
+
+========================================================================================== 
+[4] AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16@bb6f638d
+  işlemci: AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16@bb6f638d → TokenizersBackend (2 sn)
+  ! 18.1 GB > VRAM'in %80'i (15 GB) → 8-bit yükleniyor
+  model sınıfı: AutoModelForCausalLM → Qwen3ForCausalLM (532 sn)
+  toplam yükleme (indirme dahil): 534 sn
+  parametre: toplam 9.03 B | görsel+projector 0 M | 9.5 GiB ayrılmış / tepe 9.7 GiB
+  dtype: torch.bfloat16 | config: qwen3
+  --- işlenmiş prompt ---
+  <|im_start|>user
+  Ada, Bora'nın bir kare batısındadır. Ceren, Bora'nın bir kare güneyindedir. Ada, Ceren'e göre hangi yöndedir? Yalnızca yönün adını yaz.<|im_end|>
+  <|im_start|>assistant
+  
+  -----------------------
+  [text_tr     ] ✗ 'Kuzey'
+                 raw='Kuzey<|im_end|>'
+                 prompt=42 tok, görsel=-1 tok, yeni=2 tok, 1.37 sn
+  [text_en     ] ✗ 'North'
+                 raw='North<|im_end|>'
+                 prompt=37 tok, görsel=-1 tok, yeni=2 tok, 0.68 sn
+  [img_tr      ] — atlandı (metin modeli)
+  [img_en      ] — atlandı (metin modeli)
+  [vision_check] — atlandı (metin modeli)
+  9.5 GiB ayrılmış / tepe 9.7 GiB
+  bellek boşaltıldı → 0.0 GiB

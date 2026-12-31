@@ -1,0 +1,49 @@
+
+
+========================================================================================== 
+[3] Qwen/Qwen3.5-9B@c2022362
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:140: UserWarning: 
+  işlemci: Qwen/Qwen3.5-9B@c2022362 → Qwen3VLProcessor (12 sn)
+  ! 19.3 GB > VRAM'in %80'i (15 GB) → 8-bit yükleniyor
+  model sınıfı: AutoModelForImageTextToText → Qwen3_5ForConditionalGeneration (287 sn)
+  toplam yükleme (indirme dahil): 299 sn
+  parametre: toplam 9.41 B | görsel+projector 456 M | 10.7 GiB ayrılmış / tepe 10.7 GiB
+  dtype: torch.bfloat16 | config: qwen3_5
+  --- işlenmiş prompt ---
+  <|im_start|>user
+  Ada, Bora'nın bir kare batısındadır. Ceren, Bora'nın bir kare güneyindedir. Ada, Ceren'e göre hangi yöndedir? Yalnızca yönün adını yaz.<|im_end|>
+  <|im_start|>assistant
+  <think>
+  
+  </think>
+  
+  
+  -----------------------
+WARNING:bitsandbytes.autograd._functions:MatMul8bitLt: inputs will be cast from torch.bfloat16 to float16 during quantization
+  [text_tr     ] ✗ 'Kuzey'
+                 raw='Kuzey<|im_end|>\n<|endoftext|>'
+                 prompt=61 tok, görsel=0 tok, yeni=6 tok, 148.05 sn
+  [text_en     ] ✗ 'North'
+                 raw='North<|im_end|>\n<|endoftext|>'
+                 prompt=45 tok, görsel=0 tok, yeni=4 tok, 0.99 sn
+  --- işlenmiş prompt ---
+  <|im_start|>user
+  <|vision_start|><576×<|image_pad|>><|vision_end|>Görseldeki sahneye göre Ada, Ceren'e göre hangi yöndedir? Yalnızca yönün adını yaz.<|im_end|>
+  <|im_start|>assistant
+  <think>
+  
+  </think>
+  
+  
+  -----------------------
+  [img_tr      ] ✗ 'Kuzey'
+                 raw='Kuzey<|im_end|>\n<|endoftext|>'
+                 prompt=619 tok, görsel=576 tok, yeni=6 tok, 29.05 sn
+  [img_en      ] ✓ 'northwest'
+                 raw='northwest<|im_end|>\n<|endoftext|>'
+                 prompt=612 tok, görsel=576 tok, yeni=5 tok, 27.44 sn
+  [vision_check]  'Görseldeki ızgarada şu isimler ve konumlar bulunmaktadır:\n\n- **Ada**: 2. satır, 1. sütun\n- **Bora**: 2. satır, 2. sütun\n- **Ceren**: 3. satır, 2. sütun\n\nBu bilgiler, görseldeki ızgara yapısına ve yerleşime göre belirlenmiştir.'
+                 raw='Görseldeki ızgarada şu isimler ve konumlar bulunmaktadır:\n\n- **Ada**: 2. satır, 1. sütun\n- **Bora**: 2. satır, 2. sütun\n- **Ceren**: 3. satır, 2. sütun\n\nBu bilgiler, görseldeki ızgara yapısına ve yerleşime göre belirlenmiştir.<|im_end|>\n<|endoftext|>'
+                 prompt=616 tok, görsel=576 tok, yeni=94 tok, 48.72 sn
+  10.7 GiB ayrılmış / tepe 11.5 GiB
+  bellek boşaltıldı → 0.0 GiB
