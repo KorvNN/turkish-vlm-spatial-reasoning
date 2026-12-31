@@ -80,21 +80,27 @@ def load_model(cfg, quant):
     return model, proc, precision
 
 
-def generate(model, proc, prompt, image, text_only):
+def generate(model, proc, prompt, image, text_only, thinking=False):
     import torch
     content = prompt if text_only else (
         ([{"type": "image", "image": image}] if image is not None else []) + [{"type": "text", "text": prompt}])
     inputs = proc.apply_chat_template(
         [{"role": "user", "content": content}], add_generation_prompt=True, tokenize=True,
-        return_dict=True, return_tensors="pt", enable_thinking=False).to(model.device)
+        return_dict=True, return_tensors="pt", enable_thinking=thinking).to(model.device)
     n_prompt = inputs["input_ids"].shape[1]
     tok = getattr(proc, "tokenizer", proc)
     t = time.time()
     with torch.inference_mode():
         out = model.generate(**inputs, **GEN_KWARGS)
     new = out[0, n_prompt:]
+    text = tok.decode(new, skip_special_tokens=True)
+    reasoning = None
+    if "</think>" in text:  # thinking açıkken: düşünce </think>'ten önce, cevap sonra
+        reasoning, text = text.rsplit("</think>", 1)
+        reasoning = reasoning.replace("<think>", "").strip()
     return {
-        "response": tok.decode(new, skip_special_tokens=True).strip(),
+        "response": text.strip(),
+        "reasoning": reasoning,
         "response_raw": tok.decode(new, skip_special_tokens=False),
         "prompt_tokens": int(n_prompt),
         "new_tokens": int(new.shape[0]),
@@ -112,6 +118,8 @@ def main():
     ap.add_argument("--conditions", default=",".join(CONDITIONS))
     ap.add_argument("--quant", default="auto", choices=["auto", "none", "8bit", "4bit"])
     ap.add_argument("--out", default="results/raw_responses.jsonl")
+    ap.add_argument("--thinking", action="store_true", help="Modelin düşünme modunu aç (varsayılan kapalı)")
+    ap.add_argument("--max-new-tokens", type=int, default=GEN_KWARGS["max_new_tokens"])
     ap.add_argument("--show-prompts", action="store_true", help="İlk sorunun işlenmiş promptunu yazdır")
     args = ap.parse_args()
 
@@ -120,6 +128,7 @@ def main():
     from PIL import Image
 
     cfg = MODELS[args.model]
+    GEN_KWARGS["max_new_tokens"] = args.max_new_tokens
     text_only = cfg.get("kind") == "text"
     cases = json.load(open(args.cases_file, encoding="utf-8"))
     if args.cases:
@@ -134,9 +143,9 @@ def main():
     if os.path.exists(args.out):
         for line in open(args.out, encoding="utf-8"):
             r = json.loads(line)
-            done.add((r["model"], r["case_id"], r["condition"]))
-    todo = [(c, cond) for c in cases for cond in conditions if (cfg["id"], c["case_id"], cond) not in done]
-    print(f"{cfg['id']}: {len(cases)} sahne x {len(conditions)} koşul, {len(todo)} soru kaldı")
+            done.add((r["model"], r["case_id"], r["condition"], r.get("enable_thinking", False)))
+    todo = [(c, cond) for c in cases for cond in conditions if (cfg["id"], c["case_id"], cond, args.thinking) not in done]
+    print(f"{cfg['id']} (thinking={'açık' if args.thinking else 'kapalı'}): {len(cases)} sahne x {len(conditions)} koşul, {len(todo)} soru kaldı")
     if not todo:
         return
 
@@ -156,7 +165,7 @@ def main():
             if args.show_prompts and i == 1:
                 print("PROMPT:", prompt)
             try:
-                r = generate(model, proc, prompt, image, text_only)
+                r = generate(model, proc, prompt, image, text_only, args.thinking)
             except Exception as e:  # hata da kayda girer, sonra elle bakılır
                 r = {"response": None, "error": repr(e)}
             row = {
@@ -164,7 +173,7 @@ def main():
                 "revision": cfg["rev"], "processor": cfg.get("processor_id", cfg["id"]),
                 "processor_revision": cfg.get("processor_rev", cfg["rev"]),
                 "precision": precision, "gpu": gpu, "transformers": transformers.__version__,
-                "gen_kwargs": GEN_KWARGS, "enable_thinking": False,
+                "gen_kwargs": GEN_KWARGS, "enable_thinking": args.thinking,
                 "prompt": prompt, "image": f"{args.diagrams}/{case['case_id']}.png" if image is not None else None,
                 "expected_tr": case["answer_tr"], "expected_en": case["answer_en"],
                 "steps_needed": case["steps_needed"], "has_distractor": case["has_distractor"],

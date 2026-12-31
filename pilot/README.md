@@ -45,3 +45,50 @@ Ana yönlerde resim koşulları 4/4 doğru, çapraz yönlerde bütün koşullar 
 - `pilot_t4_scored.jsonl`: puanlanmış yanıtlar
 - `pilot_t4_summary.md`: `score.py` özeti
 - `pilot_t4_run.log`: çalıştırma çıktısı
+
+## Thinking testi (31 Aralık 2026)
+
+Soru: Metin skorları düşünmeye izin verilmediği için mi düşük?
+
+Önce Qwen3.5-4B (bf16, T4) aynı 8 sahnede thinking kapalı çalıştı. Sonra başarısız olduğu 3 sahne (case_008, case_010, case_019) dört koşulda thinking açık (`--thinking --max-new-tokens 3072`) tekrar soruldu.
+
+| Sahne (doğru cevap) | Koşul | Thinking kapalı | Thinking açık | Süre (açık) |
+|---|---|---|---|---|
+| case_008 (güneybatı) | TR metin | ✗ Kuzu | ⚠️ token sınırı doldu | 204 sn |
+| | EN metin | ✗ North | ⚠️ token sınırı doldu (döngü) | 202 sn |
+| | Resim TR | ✗ Kuzu | ✓ Güney-Batı | 142 sn |
+| | Resim EN | ✗ South | ✓ South-West | 103 sn |
+| case_010 (güney) | TR metin | ✗ | ✓ Güney | 54 sn |
+| | EN metin | ✓ | ✓ South | 28 sn |
+| | Resim TR | ✗ Kuzu | ✓ Güney | 36 sn |
+| | Resim EN | ✓ | ✓ South | 35 sn |
+| case_019 (batı) | TR metin | ✗ | ✓ Batı | 110 sn |
+| | EN metin | ✗ East | ✓ West | 98 sn |
+| | Resim TR | ✗ | ✓ Batı | 39 sn |
+| | Resim EN | ✓ | ✓ West | 33 sn |
+
+Thinking kapalı 3/12, açık 10/12 doğru. Kalan 2 soruda model doğru cevabı düşünce içinde bulmuş ama sınıra kadar yazmaya devam edip cevabı yazamadan kesilmiş.
+
+### Çıkarımlar
+
+1. **Düşük metin skorlarının büyük kısmı düşünmeye izin vermemekten geliyor.** "Yalnızca yönün adını yaz" + thinking kapalı, modeli 2-4 adımlık zinciri tek seferde çözmeye zorluyor. Resimde zincir olmadığı için resim koşulu metinden iyi çıkıyor. Yani bu ayarla ölçülen metin/resim farkı kısmen prompt kararının sonucu.
+2. **Thinking çapraz yönde de işe yarıyor.** case_008'i model resimde thinking kapalıyken bilemedi, açıkken iki dilde de doğru buldu.
+3. **"Kuzu" hatası.** Thinking kapalıyken 4B, Türkçe sorularda 6 kez "Kuzey" yerine "Kuzu" yazdı. Türkçeye özgü bir üretim hatası. Puanlamada geçersiz sayıldı. Hata analizi için örnek.
+4. **Aşırı şüphe.** TR metinde model "Güneybatı"yı buluyor, sonra "batı belki yazım hatasıdır, bu bulmacalar genelde tek yönle biter" diye kendini sorgulayıp sınıra kadar tartışıyor. Modellerin çapraz yönü ana yöne indirme eğilimini açıklayan bir ipucu.
+5. **Döngü.** EN metinde "South-West mi, South West mi yazayım?" cümlesini yüzlerce kez tekrarlıyor (`do_sample=False` ile bilinen tekrar sorunu).
+6. **Model Türkçe soruda da İngilizce düşünüyor** ("Thinking Process: ...").
+7. **Süre.** Thinking açık soru başına 30-200 sn, kapalı 1-15 sn. Tam deney (64 sahne x 4 koşul x 10 model) thinking açık T4'te yaklaşık 60-80 saat sürer.
+
+### Karar bekleyen konu
+
+| Seçenek | Artısı | Eksisi |
+|---|---|---|
+| A) Thinking kapalı (şimdiki) | Hızlı, bütün modeller aynı şartta | Metin skorları yapay olarak düşük |
+| B) Modelin kendi thinking modu | En yüksek skor | Gemma 3, CulTURLU, Bilge'de yok, karşılaştırma adil olmaz; yavaş, döngü riski |
+| C) Promptla "adım adım düşün, son satıra yönü yaz" | Her modele aynı talimat, thinking'den kısa | Henüz denenmedi |
+
+Öneri: C, tam deneyden önce aynı 8 sahnede denenmeli. Sınırlılık: 3 sahne, tek model; sonuç bir yön gösteriyor, bulgu değil.
+
+- `think_t4.jsonl`: ham yanıtlar (thinking açık satırlarda düşünce metni `reasoning` alanında)
+- `think_t4_scored.jsonl`, `think_t4_summary.md`: puanlama
+- `think_t4_run.log`: çalıştırma çıktısı (düşünce metinleri dahil)

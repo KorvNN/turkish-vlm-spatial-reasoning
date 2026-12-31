@@ -37,7 +37,7 @@ def tr_lower(s):
 
 def normalize(text):
     s = tr_lower(text)
-    s = re.sub(r"<think>.*?</think>", " ", s, flags=re.S)
+    s = s.rsplit("</think>", 1)[-1]  # düşünce kısmı puanlanmaz, sadece son cevap
     s = s.replace("’", "'")
     # "kuzey batı", "kuzey-batı", "north west" -> birleşik yazım
     s = re.sub(r"\b(kuzey|güney)[\s\-]+(doğu|batı)", r"\1\2", s)
@@ -82,11 +82,20 @@ def pct(a, b):
     return f"{100 * a / b:.1f}%" if b else "-"
 
 
+def short(text, n=120):
+    """Özet tabloda uzun yanıtları (ör. kesilen düşünce metni) kısalt; tam hali _scored.jsonl'de."""
+    if text is None:
+        return "None"
+    text = text.replace("\n", " ")
+    return repr(text if len(text) <= n else text[:n] + f"… [{len(text)} karakter]")
+
+
 def summarize(rows):
     lines = []
     by = collections.defaultdict(list)
     for r in rows:
-        by[(r["model"], r["condition"])].append(r)
+        cond = r["condition"] + (" +think" if r.get("enable_thinking") else "")
+        by[(r["model"], cond)].append(r)
 
     lines.append("## Koşul başına doğruluk\n")
     lines.append("| Model | Koşul | Doğru / Toplam | Doğruluk | Geçersiz | En sık cevap |")
@@ -113,13 +122,14 @@ def summarize(rows):
     if not inv:
         lines.append("Yok.")
     for r in inv:
-        lines.append(f"- {r['model']} / {r['case_id']} / {r['condition']} ({r['parse_status']}): {r.get('response')!r}")
+        lines.append(f"- {r['model']} / {r['case_id']} / {r['condition']} ({r['parse_status']}): {short(r.get('response'))}")
 
     lines.append("\n## Koşullar arasında sonucu değişen sahneler\n")
     per_case = collections.defaultdict(dict)
     for r in rows:
-        per_case[(r["model"], r["case_id"])][r["condition"]] = "✓" if r["correct"] else "✗"
-    conds = sorted({r["condition"] for r in rows})
+        cond = r["condition"] + (" +think" if r.get("enable_thinking") else "")
+        per_case[(r["model"], r["case_id"])][cond] = "✓" if r["correct"] else "✗"
+    conds = sorted({r["condition"] + (" +think" if r.get("enable_thinking") else "") for r in rows})
     lines.append("| Model | Sahne | " + " | ".join(conds) + " |")
     lines.append("|---|---|" + "---|" * len(conds))
     for (model, cid), res in sorted(per_case.items()):
@@ -136,7 +146,7 @@ SELFTEST = [
     ("Güneydoğuda", "southeast"), ("doğuya", "east"), ("Doğu", "east"), ("ISTANBUL", None),
     ("", None), ("   ", None), (None, None), ("bilmiyorum", None), ("sağ", None),
     ("kuzey veya kuzeybatı", None), ("north or northeast", None), ("Batı Doğu", None),
-    ("<think>\n\n</think>\n\nKuzeydoğu", "northeast"), ("Bora'nın güneyinde, batı", None),
+    ("<think>\n\n</think>\n\nKuzeydoğu", "northeast"), ("önce kuzey, sonra batı...</think>\n\nKuzeybatı", "northwest"), ("Bora'nın güneyinde, batı", None),
     ("The answer is southwest.", "southwest"), ("Batı'da", "west"), ("İleri", None),
     ("Kuzeyde", "north"), ("güneyindedir", "south"), ("easterly", "east"),
 ]
