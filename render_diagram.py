@@ -49,7 +49,7 @@ def render_case(case, output_path):
 
 
 if __name__ == "__main__":
-    input_file = "sample_case.json"  # İleride Kişi 1'den gelince "cases.json" yapacağız
+    input_file = "cases.json"  # İleride Kişi 1'den gelince "cases.json" yapacağız
     output_dir = "diagrams"
     os.makedirs(output_dir, exist_ok=True)
 
