@@ -27,3 +27,21 @@ Gördüklerimiz:
 - `smoke_results_t4_9b.jsonl`: model 3-4'ün ham cevapları.
 - `smoke_m3.log`, `smoke_m4.log`: 9B modellerin debug çıktıları.
 - `smoke_session_log.md`: ilk oturumun Colab kaydı. Bu kayıttaki kodda T4 için hâlâ fp16 seçiliyor. Gemma'nın bozuk çıktısından sonra bf16'ya geçtik.
+
+## Gerçek sahnelerle ikinci smoke test (31 Aralık 2026)
+
+`run_eval.py` ve `score.py` ile `cases.json`'dan 8 sahne (her yönden bir tane), 4 koşulda Qwen3.5-9B'ye soruldu. A100 ve G4 yoktu, T4'te 8-bit çalıştı.
+
+| Koşul | Doğru | Doğruluk |
+|---|---|---|
+| TR metin | 2/8 | %25 |
+| EN metin | 1/8 | %12,5 |
+| Resim + TR soru | 4/8 | %50 |
+| Resim + EN soru | 4/8 | %50 |
+
+Ana yönlerde resim koşulları 4/4 doğru, çapraz yönlerde bütün koşullar yanlış (çapraz yönün bir yarısını atıyor). Bu seçimde "fazladan cümle var" sahnelerinin hepsi çapraz yöne denk geldi, o tablodaki fark çapraz yönden kaynaklanıyor olabilir.
+
+- `pilot_t4.jsonl`: ham yanıtlar
+- `pilot_t4_scored.jsonl`: puanlanmış yanıtlar
+- `pilot_t4_summary.md`: `score.py` özeti
+- `pilot_t4_run.log`: çalıştırma çıktısı
