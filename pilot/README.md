@@ -92,3 +92,17 @@ Thinking kapalı 3/12, açık 10/12 doğru. Kalan 2 soruda model doğru cevabı 
 - `think_t4.jsonl`: ham yanıtlar (thinking açık satırlarda düşünce metni `reasoning` alanında)
 - `think_t4_scored.jsonl`, `think_t4_summary.md`: puanlama
 - `think_t4_run.log`: çalıştırma çıktısı (düşünce metinleri dahil)
+
+## llama.cpp testi (31 Aralık 2026)
+
+transformers ile T4'te Qwen3.5-9B saniyede 4-12 token üretiyordu; thinking açık tam deney 13-30 saat sürecekti. Bu yüzden ana deney için llama.cpp + 4-bit GGUF'a geçtik. Kaggle 2 x T4'te 2 sahne x 4 koşul:
+
+| Model | Doğru | Hız |
+|---|---|---|
+| Qwen3.5-9B Q4 (thinking açık) | 7/8 (1 yanıt 4096 token sınırında kesildi) | 42 tok/s, soru başına 14-185 sn |
+| CulTURLU-Gemma3-4B Q4 | 1/8 | < 1 sn |
+| Bilge-9B-Instruct Q4 (sadece metin) | 2/4 | < 1 sn |
+
+İlk denemede llama.cpp CUDA kütüphanelerini bulamayıp sessizce CPU'ya düştü (2,6 tok/s); `llamacpp_server.py` artık GPU görmezse hata veriyor. Kesilen yanıt yüzünden token sınırı 8192'ye çıkarıldı.
+
+- `llamacpp_t4.jsonl`, `llamacpp_t4_scored.jsonl`, `llamacpp_t4_summary.md`, `llamacpp_t4_run.log`

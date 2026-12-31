@@ -1,0 +1,69 @@
+$ git clone -q https://github.com/KorvNN/turkish-vlm-spatial-reasoning repo && cd repo && git log -1 --oneline
+7d7fe64 Thinking testi: Qwen3.5-4B thinking kapalı/açık karşılaştırması, debug logları ve çıkarımlar
+$ cd repo && python -u run_eval.py --model qwen3.5-9b --cases case_008,case_034 --out /kaggle/working/llama.jsonl
+Qwen/Qwen3.5-9B (thinking=açık): 2 sahne x 4 koşul, 8 soru kaldı
+indiriliyor: https://github.com/ggml-org/llama.cpp/releases/download/b13854/llama-b13854-bin-ubuntu-cuda-12.8-x64.tar.gz
+indiriliyor: https://github.com/ggml-org/llama.cpp/releases/download/b13854/cudart-llama-b13854-bin-ubuntu-cuda-12.8-x64.tar.gz
+indiriliyor: https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf
+indiriliyor: https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-F16.gguf
+Available devices:
+  CUDA0: Tesla T4 (14911 MiB, 14806 MiB free)
+  CUDA1: Tesla T4 (14911 MiB, 14806 MiB free)
+GPU: Tesla T4 | llama.cpp b13854 | unsloth/Qwen3.5-9B-GGUF/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf
+Yüklendi: Q4_K_M, 181 sn, thinking=açık, max_new_tokens=4096
+[1/8] case_008 text_tr  beklenen=güneybatı  yanıt='Güneybatı' 3596 tok 42.0 tok/s (185.31 sn)
+[2/8] case_008 text_en  beklenen=southwest  yanıt='' 4096 tok 41.8 tok/s (98.13 sn, max_new_tokens doldu)
+[3/8] case_008 image_tr beklenen=güneybatı  yanıt='Güneybatı' 769 tok 42.1 tok/s (41.1 sn)
+[4/8] case_008 image_en beklenen=southwest  yanıt='South-West' 547 tok 42.1 tok/s (13.72 sn)
+[5/8] case_034 text_tr  beklenen=kuzey      yanıt='Kuzey' 583 tok 42.1 tok/s (14.01 sn)
+[6/8] case_034 text_en  beklenen=north      yanıt='North' 565 tok 42.1 tok/s (13.55 sn)
+[7/8] case_034 image_tr beklenen=kuzey      yanıt='Kuzey' 566 tok 42.1 tok/s (14.15 sn)
+[8/8] case_034 image_en beklenen=north      yanıt='North' 714 tok 42.1 tok/s (17.67 sn)
+Bitti: 579 sn -> /kaggle/working/llama.jsonl
+$ grep -iE 'CUDA|offload|error|layers' ~/.cache/vlm-eval/server-qwen3.5-9b.log | head -15
+$ cd repo && python -u run_eval.py --model culturlu-gemma3-4b --cases case_008,case_034 --out /kaggle/working/llama.jsonl
+ytu-ce-cosmos/CulTURLU-Gemma3-4B (thinking=kapalı): 2 sahne x 4 koşul, 8 soru kaldı
+indiriliyor: https://huggingface.co/mradermacher/CulTURLU-Gemma3-4B-GGUF/resolve/7f16bcce85e4645b46aa960ca1ea203538ef85c7/CulTURLU-Gemma3-4B.Q4_K_M.gguf
+indiriliyor: https://huggingface.co/ggml-org/gemma-3-4b-it-GGUF/resolve/d0976223747697cb51e056d85c532013931fe52e/mmproj-model-f16.gguf
+Available devices:
+  CUDA0: Tesla T4 (14911 MiB, 14806 MiB free)
+  CUDA1: Tesla T4 (14911 MiB, 14806 MiB free)
+GPU: Tesla T4 | llama.cpp b13854 | mradermacher/CulTURLU-Gemma3-4B-GGUF/7f16bcce85e4645b46aa960ca1ea203538ef85c7/CulTURLU-Gemma3-4B.Q4_K_M.gguf
+Yüklendi: Q4_K_M, 63 sn, thinking=kapalı, max_new_tokens=64
+[1/8] case_008 text_tr  beklenen=güneybatı  yanıt='Güney' 3 tok 42.5 tok/s (18.05 sn)
+[2/8] case_008 text_en  beklenen=southwest  yanıt='South' 2 tok 47.1 tok/s (0.12 sn)
+[3/8] case_008 image_tr beklenen=güneybatı  yanıt='Doğu' 3 tok 53.6 tok/s (0.94 sn)
+[4/8] case_008 image_en beklenen=southwest  yanıt='South' 2 tok 65.6 tok/s (0.75 sn)
+[5/8] case_034 text_tr  beklenen=kuzey      yanıt='Güney' 3 tok 67.8 tok/s (0.12 sn)
+[6/8] case_034 text_en  beklenen=north      yanıt='South' 2 tok 68.0 tok/s (0.07 sn)
+[7/8] case_034 image_tr beklenen=kuzey      yanıt='Kuzey' 4 tok 69.8 tok/s (0.76 sn)
+[8/8] case_034 image_en beklenen=north      yanıt='South' 2 tok 66.9 tok/s (0.72 sn)
+Bitti: 85 sn -> /kaggle/working/llama.jsonl
+$ cd repo && python -u run_eval.py --model bilge-9b-instruct --cases case_008,case_034 --out /kaggle/working/llama.jsonl
+AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16 (thinking=kapalı): 2 sahne x 2 koşul, 4 soru kaldı
+indiriliyor: https://huggingface.co/ggufvault/AlicanKiraz0-Bilge-9B-Instruct-BF16-GGUF/resolve/74f79fabb8c9344d6fa50ff40fb04f01e19e67f3/AlicanKiraz0-Bilge-9B-Instruct-BF16-Q4_K_M.gguf
+Available devices:
+  CUDA0: Tesla T4 (14911 MiB, 14806 MiB free)
+  CUDA1: Tesla T4 (14911 MiB, 14806 MiB free)
+GPU: Tesla T4 | llama.cpp b13854 | ggufvault/AlicanKiraz0-Bilge-9B-Instruct-BF16-GGUF/74f79fabb8c9344d6fa50ff40fb04f01e19e67f3/AlicanKiraz0-Bilge-9B-Instruct-BF16-Q4_K_M.gguf
+Yüklendi: Q4_K_M, 102 sn, thinking=kapalı, max_new_tokens=64
+[1/4] case_008 text_tr  beklenen=güneybatı  yanıt='Kuzey' 2 tok 23.9 tok/s (0.29 sn)
+[2/4] case_008 text_en  beklenen=southwest  yanıt='North' 2 tok 28.9 tok/s (0.15 sn)
+[3/4] case_034 text_tr  beklenen=kuzey      yanıt='Kuzey' 2 tok 33.9 tok/s (0.13 sn)
+[4/4] case_034 text_en  beklenen=north      yanıt='North' 2 tok 34.0 tok/s (0.11 sn)
+Bitti: 102 sn -> /kaggle/working/llama.jsonl
+$ cd repo && python score.py /kaggle/working/llama.jsonl | head -14
+## Koşul başına doğruluk
+
+| Model | Koşul | Doğru / Toplam | Doğruluk | Geçersiz | En sık cevap |
+|---|---|---|---|---|---|
+| AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16 | text_en | 1/2 | 50.0% | 0 | north (2) |
+| AlicanKiraz0/AlicanKiraz0-Bilge-9B-Instruct-BF16 | text_tr | 1/2 | 50.0% | 0 | north (2) |
+| Qwen/Qwen3.5-9B | image_en +think | 2/2 | 100.0% | 0 | southwest (1) |
+| Qwen/Qwen3.5-9B | image_tr +think | 2/2 | 100.0% | 0 | southwest (1) |
+| Qwen/Qwen3.5-9B | text_en +think | 1/2 | 50.0% | 1 | GEÇERSİZ (1) |
+| Qwen/Qwen3.5-9B | text_tr +think | 2/2 | 100.0% | 0 | southwest (1) |
+| ytu-ce-cosmos/CulTURLU-Gemma3-4B | image_en | 0/2 | 0.0% | 0 | south (2) |
+| ytu-ce-cosmos/CulTURLU-Gemma3-4B | image_tr | 1/2 | 50.0% | 0 | east (1) |
+| ytu-ce-cosmos/CulTURLU-Gemma3-4B | text_en | 0/2 | 0.0% | 0 | south (2) |
+| ytu-ce-cosmos/CulTURLU-Gemma3-4B | text_tr | 0/2 | 0.0% | 0 | south (2) |

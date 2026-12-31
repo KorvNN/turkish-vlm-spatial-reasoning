@@ -72,6 +72,8 @@ def parse_answer(text):
 def score_rows(rows):
     for r in rows:
         label, status = parse_answer(r.get("response"))
+        if status == "empty" and r.get("hit_max_tokens"):
+            status = "truncated"  # thinking token sınırında kesildi, cevap yazılamadı
         r["parsed"] = label
         r["parse_status"] = status
         r["correct"] = label == r["expected_en"]

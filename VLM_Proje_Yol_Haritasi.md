@@ -42,6 +42,16 @@ Kurallar:
 - Ana deney A100'de bf16 ile yapılacak. T4'te 8-bit ile yaptığımız denemeler sadece pilot.
 - Fine-tuning için eğitim sahneleri ayrı bir seed ile üretilir ve test sahneleriyle çakışmadığı kontrol edilir.
 
+### Ana deney ayarları (31 Aralık 2026'da donduruldu, etiket `v1-frozen`)
+
+- Çekirdek modeller: Qwen3.5-9B, gemma-3-4b-it ↔ CulTURLU-Gemma3-4B, Bilge-9B-Instruct (sadece metin). Diğerleri zaman kalırsa.
+- Koşullar: `text_tr`, `text_en`, `image_tr`, `image_en` (resim sorusu iki dilde).
+- Prompt düz: "Yalnızca yönün adını yaz." / "Write only the direction." CoT gerekirse iyileştirme çalışması olarak ayrıca koşulur.
+- Thinking'i destekleyen modellerde (Qwen3.5) açık, token sınırı 8192. Desteklemeyenlerde kapalı, sınır 64. Sınıra dayanıp cevap yazamayan yanıt geçersiz (`truncated`).
+- Motor: llama.cpp `b13854`, bütün modeller 4-bit `Q4_K_M` GGUF; görsel kodlayıcı (mmproj) f16. `temperature=0`, `seed=0`.
+- CulTURLU'nun GGUF'unda mmproj yok; görsel kodlayıcısı gemma-3-4b ile bayt bayt aynı olduğu için gemma-3-4b'nin mmproj'u kullanılıyor.
+- Donanım: Kaggle 2 x T4. Tam koşu: `kaggle kernels push -p kaggle --accelerator NvidiaTeslaT4`.
+
 Pilot denemenin kodu ve sonuçları `pilot/` klasöründe.
 
 ## Sahneler
